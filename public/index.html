@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jukebox Web</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Jukebox</h1>
+    <p>Search for a song and press <strong>Add</strong> to request it to the host's speaker.</p>
+
+    <div class="search">
+      <input id="q" placeholder="Search by title, artist or album..." autocomplete="off" />
+      <button id="btnSearch">Search</button>
+    </div>
+
+    <ul id="results" class="results"></ul>
+
+    <div id="status" class="status"></div>
+
+    <footer>
+      <small>If something fails, ask the host to check that their Spotify is playing on a connected device.</small>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
